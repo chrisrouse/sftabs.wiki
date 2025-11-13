@@ -12,17 +12,10 @@ SF Tabs is available for Firefox and Chrome browsers. Choose your browser below 
 
 ### Installation Steps
 
-1. **Visit Firefox Add-ons**
-   Search for "SF Tabs" in the Firefox Add-ons marketplace
+SF Tabs is available for Chrome, Firefox, and Edge, on Mac and Windows. 
 
-2. **Click "Add to Firefox"**
-   Review the permissions and click the button to install
-
-3. **Confirm Installation**
-   Click "Add" when prompted to confirm the installation
-
-4. **You're ready!**
-   Navigate to any Salesforce Setup page to see your custom tabs
+[Install for Firefox]: https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefox&logoColor=white
+[Firefox Add-ons]: https://addons.mozilla.org/en-US/firefox/addon/your-addon-name/
 
 ### Required Permissions
 
