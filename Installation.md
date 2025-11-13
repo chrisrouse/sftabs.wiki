@@ -12,10 +12,14 @@ SF Tabs is available for Firefox and Chrome browsers. Choose your browser below 
 
 ### Installation Steps
 
-SF Tabs is available for Chrome, Firefox, and Edge, on Mac and Windows. 
+SF Tabs is available for Firefox, Chrome, and Edge browsers. Choose your browser below to get started.
 
-[Install for Firefox]: https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefox&logoColor=white
-[Firefox Add-ons]: https://addons.mozilla.org/en-US/firefox/addon/your-addon-name/
+<a href="https://addons.mozilla.org/en-US/firefox/addon/sf-tabs/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefox&logoColor=white" alt="Firefox"></a>
+
+<a href="https://chromewebstore.google.com/detail/sf-tabs/lkimhffllnjkacnhjfehaihcjilcmdlo" target="_blank"><img src="https://img.shields.io/badge/Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome"></a>
+
+<a href="https://microsoftedge.microsoft.com/addons/detail/sf-tabs/kchadlkjcefbnojjnmmpcnfnhcfbdjbb" target="_blank"><img src="https://img.shields.io/badge/Edge-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Edge"></a>
+
 
 ### Required Permissions
 
