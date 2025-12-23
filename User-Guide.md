@@ -1,6 +1,4 @@
 
-# User Guide
-
 Learn how to use SF Tabs to customize your Salesforce Setup experience.
 
 ## Table of contents

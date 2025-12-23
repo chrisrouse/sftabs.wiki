@@ -1,6 +1,4 @@
 
-# Keyboard Shortcuts
-
 SF Tabs supports keyboard shortcuts for quick access to your first 10 custom tabs. This page explains how to set up and use these shortcuts.
 
 ## Table of contents

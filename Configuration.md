@@ -1,6 +1,4 @@
 
-# Configuration Reference
-
 This page documents the SF Tabs configuration file format, which is used when importing and exporting settings.
 
 ## Table of contents

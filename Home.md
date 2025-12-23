@@ -1,5 +1,3 @@
-# SF Tabs
-
 Customize your Salesforce Setup menu with quick-access tabs
 
 [Get Started](Installation) | [View on GitHub](https://github.com/chrisrouse/sftabs)
