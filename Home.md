@@ -8,6 +8,15 @@ Customize your Salesforce Setup menu with quick-access tabs
 
 ## Features
 
+### Profiles (NEW in v1.5.0)
+Create multiple tab configurations for different Salesforce orgs or work contexts. Automatically switch profiles based on URL patterns (MyDomain matching).
+
+### Dropdown Menus (NEW in v1.5.0)
+Organize related tabs under dropdown menus. Auto-populate Object Manager dropdowns or create custom menus via drag-and-drop.
+
+### Storage Options (NEW in v1.5.0)
+Choose between Sync Storage (cloud, cross-device) or Local Storage (device-only, unlimited tabs).
+
 ### Custom Tab Management
 Add, edit, and remove tabs directly from the Salesforce setup interface. Support for Setup pages, Object pages, and custom URLs.
 
@@ -21,7 +30,7 @@ Easily organize your tabs by dragging them into your preferred order.
 Light mode, Dark mode, and System detection. Compact mode for condensed viewing.
 
 ### Import/Export Settings
-Backup your configuration or share it with team members.
+Backup your configuration or share it with team members. Export individual profiles or everything.
 
 ### Keyboard Shortcuts
 Quick access to your first 10 tabs via keyboard shortcuts (configurable).
