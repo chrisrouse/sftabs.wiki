@@ -5,7 +5,13 @@ SF Tabs supports keyboard shortcuts for quick access to your first 10 custom tab
 
 ## Table of contents
 
-1. TOC
+- [Available Shortcuts](#available-shortcuts)
+- [Setting Up Shortcuts in Firefox](#setting-up-shortcuts-in-firefox)
+- [Setting Up Shortcuts in Chrome](#setting-up-shortcuts-in-chrome)
+- [Best Practices](#best-practices)
+- [Organizing Your Tabs for Shortcuts](#organizing-your-tabs-for-shortcuts)
+- [Troubleshooting](#troubleshooting)
+- [Tips & Tricks](#tips--tricks)
 
 
 ## Available Shortcuts

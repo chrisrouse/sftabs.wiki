@@ -5,7 +5,12 @@ This page documents the SF Tabs configuration file format, which is used when im
 
 ## Table of contents
 
-1. TOC
+- [Configuration File Structure](#configuration-file-structure)
+- [Custom Tabs](#custom-tabs)
+- [User Settings](#user-settings)
+- [Complete Configuration Example](#complete-configuration-example)
+- [Common Setup Page Paths](#common-setup-page-paths)
+- [Sharing Configurations](#sharing-configurations)
 
 
 ## Configuration File Structure

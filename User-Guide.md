@@ -5,7 +5,22 @@ Learn how to use SF Tabs to customize your Salesforce Setup experience.
 
 ## Table of contents
 
-1. TOC
+- [Opening the Extension](#opening-the-extension)
+- [Adding a New Tab](#adding-a-new-tab)
+- [Tab Types](#tab-types)
+- [Creating Dropdown Menus](#creating-dropdown-menus)
+  - [Object Manager Dropdowns](#object-manager-dropdowns-automatic)
+  - [Manual Dropdowns](#manual-dropdowns-drag-and-drop)
+  - [Folder-Style Tabs](#folder-style-tabs-menu-containers)
+- [Editing Tabs](#editing-tabs)
+- [Reordering Tabs](#reordering-tabs)
+- [Deleting Tabs](#deleting-tabs)
+- [Keyboard Shortcuts](#keyboard-shortcuts)
+- [Settings](#settings)
+- [Profiles](#profiles)
+- [Import/Export Configuration](#importexport-configuration)
+- [Upgrading to v1.5.0](#upgrading-to-v150-migration-wizard)
+- [Troubleshooting](#troubleshooting)
 
 
 ## Opening the Extension
