@@ -6,13 +6,13 @@ Customize your Salesforce Setup menu with quick-access tabs
 
 ## Features
 
-### [Profiles](User-Guide#profiles) (NEW in v1.5.0)
+### [Profiles](User-Guide#profiles) (NEW in v2.0.0)
 Create multiple tab configurations for different Salesforce orgs or work contexts. Automatically switch profiles based on URL patterns (MyDomain matching).
 
-### [Dropdown Menus](User-Guide#creating-dropdown-menus) (NEW in v1.5.0)
+### [Dropdown Menus](User-Guide#creating-dropdown-menus) (NEW in v2.0.0)
 Organize related tabs under dropdown menus. Auto-populate Object Manager dropdowns or create custom menus via drag-and-drop.
 
-### [Storage Options](User-Guide#sync--storage) (NEW in v1.5.0)
+### [Storage Options](User-Guide#sync--storage) (NEW in v2.0.0)
 Choose between Sync Storage (cloud, cross-device) or Local Storage (device-only, unlimited tabs).
 
 ### [Custom Tab Management](User-Guide#adding-a-new-tab)
