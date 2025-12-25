@@ -30,7 +30,7 @@ Light mode, Dark mode, and System detection. Compact mode for condensed viewing.
 ### [Import/Export Settings](User-Guide#importexport-configuration)
 Backup your configuration or share it with team members. Export individual profiles or everything.
 
-### [Keyboard Shortcuts](Shortcuts)
+### [Keyboard Shortcuts](User-Guide#keyboard-shortcuts)
 Quick access to your first 10 tabs via keyboard shortcuts (configurable).
 
 ---

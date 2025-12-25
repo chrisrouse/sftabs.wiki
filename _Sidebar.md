@@ -7,7 +7,7 @@
 ### User Documentation
 * [User Guide](User-Guide)
 * [Configuration](Configuration)
-* [Keyboard Shortcuts](Shortcuts)
+* [Keyboard Shortcuts](User-Guide#keyboard-shortcuts)
 
 ### Links
 * [GitHub Repository](https://github.com/chrisrouse/sftabs)
